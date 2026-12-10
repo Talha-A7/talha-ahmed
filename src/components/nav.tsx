@@ -32,9 +32,25 @@ export function Nav() {
     >
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8">
         <a href="#hero" className="group flex items-center gap-2.5" aria-label="Back to top">
-          <span className="flex h-8 w-8 items-center justify-center rounded-lg border border-emerald-400/40 bg-emerald-500/10 font-mono text-xs font-bold text-emerald-300 transition-colors group-hover:bg-emerald-500/20">
-            TA
-          </span>
+          <svg
+            viewBox="0 0 64 64"
+            aria-hidden="true"
+            className="h-8 w-8 rounded-lg ring-1 ring-white/10 transition-shadow group-hover:ring-emerald-400/50"
+          >
+            <rect width="64" height="64" rx="14" fill="#121216" />
+            <text
+              x="31"
+              y="45"
+              textAnchor="middle"
+              fontFamily="Georgia, 'Times New Roman', serif"
+              fontStyle="italic"
+              fontSize="38"
+              fill="#f4f4f5"
+            >
+              t
+            </text>
+            <circle cx="45" cy="42" r="4.5" fill="#34d399" />
+          </svg>
           <span className="font-display text-sm font-extrabold tracking-wide text-white">
             Talha <span className="text-emerald-400">Ahmed</span>
           </span>
